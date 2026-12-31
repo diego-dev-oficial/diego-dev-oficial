@@ -34,7 +34,7 @@ e ficar cada vez melhor em motion design.
 ## Linguagens que uso
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,py,html,css,go,java,kotlin&perline=8"/>
+<img src="https://skillicons.dev/icons?i=js,ts,py,html,css,go,java,kotlin,c,cpp,cs,php,rust,dart,lua,bash&perline=8"/>
 </div>
 
 ## Frontend
@@ -45,10 +45,18 @@ e ficar cada vez melhor em motion design.
 React · Next.js · Tailwind · Three.js · Vite · GSAP · Motion · Lenis · Lucide
 </div>
 
+## Backend e APIs
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,bun,express,discordjs&perline=4"/>
+<br/>
+Elysia · Node.js · Bun · Express · Discord.js · REST APIs · Webhooks · OAuth2
+</div>
+
 ## Ferramentas dos meus projetos
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,discordjs,git,github,cloudflare,vercel&perline=6"/>
+<img src="https://skillicons.dev/icons?i=git,github,cloudflare,vercel&perline=4"/>
 </div>
 
 <div align="center">
