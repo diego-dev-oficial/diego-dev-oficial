@@ -48,9 +48,7 @@ React · Next.js · Tailwind · Three.js · Vite · GSAP · Motion · Lenis · L
 ## Backend e APIs
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,bun,express,discordjs&perline=4"/>
-<br/>
-Elysia · Node.js · Bun · Express · Discord.js · REST APIs · Webhooks · OAuth2
+<img src="https://skillicons.dev/icons?i=elysia,nodejs,bun,express&perline=4"/>
 </div>
 
 ## Ferramentas dos meus projetos
